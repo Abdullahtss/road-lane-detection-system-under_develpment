@@ -1,0 +1,29 @@
+# Ignore large video files (GitHub 100MB limit)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Ignore debug frames directory
+debug_frames/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
